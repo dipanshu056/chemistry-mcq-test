@@ -1,4 +1,7 @@
 # Class 10 Chemistry Online MCQ Portal (Sunder Kiran Public School)
+#Links:
+- **Click on -** https://chemistry-mcq-test-awwo.vercel.app/.
+- **Result on - ** https://docs.google.com/spreadsheets/d/1xHz_skrP-HsGKOxKV0FTVQlV0GBdf5fxlq14flD0T38/edit?gid=0#gid=0.
 
 ## Features Included
 - **Registration Screen:** Student Name, Roll Number, Class & Section.
